@@ -184,7 +184,8 @@ located in the /materials directory. \
 Hint: each record in the database is a struct data type with the fields in the same 
 order as they are described above (!). \
 An example of the user interface implementation can be found in the materials. \
-Using third-party libraries is not allowed. ==***
+Using third-party libraries is not allowed. \
+It is forbidden to make system calls using the system() function and other similar functions that can access the system kernel directly. This prohibition applies to all subsequent quests ==***
 
 ***LOADING...***
 
