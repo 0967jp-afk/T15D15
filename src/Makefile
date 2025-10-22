@@ -14,6 +14,6 @@ $(TARGET): $(OBJECTS)
 build_db: $(TARGET)
 
 clean:
-	rm -f $(OBJECTS) $(TARGET)
+	rm -f $(OBJECTS) $(TARGET) *.db
 
 .PHONY: build_db clean
